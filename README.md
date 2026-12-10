@@ -1,154 +1,152 @@
-# Guhan K
+![Guhan K — Embedded Systems and IoT Engineering Workstation Header](./assets/workstation-header.svg)
 
-**B.E. Electronics & Communication Engineering (3rd Year) · Aspiring Embedded Systems Engineer**  
-Velalar College of Engineering and Technology · Erode, Tamil Nadu, India
+> *Bridging hardware and software through practical embedded systems, wireless sensor networks, and edge intelligence.*
 
-> *Bridging hardware and software through practical embedded systems, IoT sensor networks, and edge intelligence.*
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-guhan--portfolio-00B4D8?style=flat-square&logo=vercel&logoColor=white)](https://guhan-portfolio-amber.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-guhan--star-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/guhan-star)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Guhan%20K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guhan-k-628aa8331/)
-[![Email](https://img.shields.io/badge/Email-guhank14%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:guhank14@gmail.com)
+**Quick Links:** [Portfolio](https://guhan-portfolio-amber.vercel.app) · [LinkedIn](https://www.linkedin.com/in/guhan-k-628aa8331/) · [Email](mailto:guhank14@gmail.com) · [GitHub](https://github.com/guhan-star)
 
 ---
 
-## About Me
+## About the Engineer
 
-I am a third-year B.E. Electronics and Communication Engineering student at **Velalar College of Engineering and Technology**, focused on building a foundation in **Embedded Systems** and **hardware-software integration**.
+I am a third-year **B.E. Electronics and Communication Engineering** student at **Velalar College of Engineering and Technology** (Erode, Tamil Nadu, India), working toward a career as an **Embedded Systems Engineer**.
 
-My academic and project work centers on connecting microcontrollers, sensors, and wireless communication modules with reliable software backends and interfaces. I learn by building end-to-end engineering prototypes—from breadboard sensor nodes and firmware to data pipelines, network security monitors, and web dashboards.
+My engineering focus sits at the boundary between physical hardware and software systems—interfacing microcontrollers and sensors, designing wireless communication links, and building the local or cloud software needed to monitor and interpret real-world data. Rather than treating hardware and software as separate tracks, I learn through end-to-end prototypes that connect benchtop electronics to practical firmware, network services, and user interfaces.
 
-- **Degree:** B.E. Electronics and Communication Engineering (3rd Year)
-- **Institution:** Velalar College of Engineering and Technology
-- **Career Direction:** Embedded Systems Engineer (Firmware, IoT, and Cyber-Physical Systems)
-- **Portfolio:** [guhan-portfolio-amber.vercel.app](https://guhan-portfolio-amber.vercel.app)
+![Four-layer Embedded Systems Engineering Stack](./assets/lab-architecture.svg)
 
 ---
 
-## Current Focus
+## Current Engineering Focus
 
-### Ongoing Learning & Active Development
-- **Embedded Firmware & Hardware Prototyping:** Developing microcontroller applications, sensor interfacing, and PCB schematic/layout workflows using ESP32, Arduino, and KiCad.
-- **Cloud-AI + Lightweight Desktop Client Architecture:** Iterating on [J.A.R.V.I.S.](https://github.com/guhan-star/J.A.R.V.I.S), separating a lightweight Windows background agent and Electron HUD from cloud-side AI reasoning.
-- **Engineering Tooling:** Expanding [Component Logger](https://github.com/guhan-star/Component-Logger), an electronics component inventory, custody tracking, and BOM-sharing web platform.
+### Active Development & Ongoing Learning
+- **Embedded Firmware & Hardware Prototyping:** Strengthening microcontroller firmware design, sensor interfacing, and schematic/PCB workflows in KiCad using ESP32 and Arduino platforms.
+- **Cloud-Only AI & Lightweight Desktop Client (`J.A.R.V.I.S.`):** Refactoring toward a clear split where heavy AI reasoning and orchestration live in the cloud while the Windows client stays lightweight for local interaction and approved laptop operations.
+- **Electronics Lab Tooling (`Component Logger`):** Maintaining and refining a full-stack inventory, custody tracking, and BOM-sharing web application for student and lab component management.
 
-### Completed Academic & Prototype Projects
-- **LoRa Sensor Networking:** Built and documented a three-node ESP32 + SX1278 LoRa environmental and motion monitoring prototype ([Project E.C.H.O.](https://github.com/guhan-star/Project-ECHO)).
-- **IoT Network Security:** Developed an XGBoost-based botnet traffic classifier and Scapy packet-capture dashboard ([IoT Sentinel](https://github.com/guhan-star/Iot-Sentinal)).
-- **Industrial & Energy ML Pipelines:** Completed end-to-end data cleaning, modeling, and Streamlit dashboards for semiconductor wafer defect prediction and electricity demand forecasting.
-
----
-
-## Technical Skills
-
-### 1. Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### 2. Embedded Platforms & Microcontrollers
-![ESP32](https://img.shields.io/badge/ESP32%20%2F%20ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-
-### 3. Electronics & PCB Design
-![KiCad](https://img.shields.io/badge/KiCad-314CB6?style=flat-square&logo=kicad&logoColor=white)
-`Sensor Interfacing (MPU6050, DHT11)` · `LoRa RF Modules (SX1278)` · `Circuit Prototyping`
-
-### 4. IoT & Communication
-`433 MHz LoRa Peer/Broadcast` · `Wi-Fi AP & Embedded Web Servers` · `WebSockets` · `Windows Named Pipe IPC` · `Packet Capture (Scapy)`
-
-### 5. Software Development
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-`XGBoost` · `PostgreSQL (Prisma)`
-
-### 6. Tools & Development Environment
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+### Completed Prototypes & Academic Pipelines
+- **Sub-GHz LoRa Sensor Network (`Project E.C.H.O.`):** Built a three-node ESP32 + SX1278 LoRa (433 MHz) environmental and motion monitoring prototype with local Wi-Fi AP dashboards.
+- **IoT Network Security (`IoT Sentinel`):** Built a hackathon prototype combining Scapy packet capture, an XGBoost classifier trained on the IoT23 dataset, and a Flask monitoring dashboard.
+- **Industrial & Energy Analytics:** Completed end-to-end ML workflows and Streamlit dashboards for semiconductor wafer defect prediction (`UCI SECOM`) and electricity demand forecasting (`UCI Tetouan City`).
 
 ---
 
-## Featured Projects
+## Technical Domains
+
+- **Programming:** `C`, `C++`, `Python`, `TypeScript`, `JavaScript`, `HTML5`, `CSS3`
+- **Microcontrollers & Embedded Platforms:** `ESP32`, `ESP32-S3`, `Arduino`
+- **Electronics & PCB Design:** `KiCad` (schematics and layout), benchtop circuit prototyping, sensor bring-up
+- **Sensors & Communication:** `MPU6050` (accelerometer/gyroscope), `DHT11` (temperature/humidity), `SX1278 LoRa (433 MHz)`, Wi-Fi AP & embedded web servers
+- **IoT & Networking:** Peer-to-peer/broadcast LoRa telemetry, WebSockets, Windows Named Pipe IPC, packet capture with `Scapy`, TCP socket scanning
+- **Software & AI Tools:** `React`, `Next.js`, `Electron`, `Vite`, `Flask`, `FastAPI`, `Streamlit`, `scikit-learn`, `XGBoost`, `pandas`, `PostgreSQL (Prisma)`, `Tailwind CSS`
+- **Development Environment:** `Git`, `GitHub`, `VS Code`, `MATLAB`, `Vercel`, `Supabase`, `pytest`
+
+---
+
+## Featured Engineering Projects
 
 Projects are ordered by relevance to **Embedded Systems, IoT, Hardware Tooling, and Systems Engineering**.
 
-### Core Embedded, IoT & Systems Projects
+### 1. Project E.C.H.O. — Distributed ESP32 & LoRa Monitoring Network
 
-#### 1. Project E.C.H.O. — Distributed ESP32 & LoRa Monitoring Network
-- **Repository:** [guhan-star/Project-ECHO](https://github.com/guhan-star/Project-ECHO)
-- **Description:** A three-node (Nodes A, B, C) environmental and motion monitoring network built with ESP32 and 433 MHz SX1278 LoRa transceivers. Each node reads local vibration/tilt (MPU6050) and temperature/humidity (DHT11), broadcasts packets over LoRa, evaluates danger thresholds, and hosts a local Wi-Fi AP web dashboard.
-- **Problem Addressed:** Enables short-to-medium range distributed sensor visibility across nodes without relying on external internet or cellular infrastructure.
-- **Technologies:** ESP32, SX1278 LoRa (433 MHz), MPU6050, DHT11, C++ / Arduino, Embedded Wi-Fi Web Server.
-- **Status:** Prototype / Educational Project *(implements direct peer-to-peer/broadcast LoRa communication; multi-hop mesh routing is documented as future work).*
-
-#### 2. IoT Sentinel — Real-Time Botnet Detection & Forensics
-- **Repository:** [guhan-star/Iot-Sentinal](https://github.com/guhan-star/Iot-Sentinal)
-- **Description:** Behavioral network traffic analysis and botnet detection system for IoT environments. Captures live packets, engineers flow/behavioral features, classifies traffic with an XGBoost model trained on the IoT23 dataset, and surfaces alerts and TTL/latency forensic reasoning on a web dashboard.
-- **Problem Addressed:** Identifies compromised IoT devices and malicious botnet traffic on local networks in real time.
-- **Technologies:** Python, XGBoost, scikit-learn, Scapy, Flask, HTML/JavaScript.
-- **Status:** Hackathon Prototype (`ai_brain/` classifier service and `dashboard/` live sniffer UI).
-
-#### 3. DeepSea Border Security System — Maritime Monitoring Frontend
-- **Repository:** [guhan-star/DeepSea-Border-Security-System](https://github.com/guhan-star/DeepSea-Border-Security-System)
-- **Description:** Web-based Coast Guard surveillance dashboard and vessel display interface featuring an interactive SVG maritime zone map (Safe, Border, and Restricted zones), geofencing alerts, activity logs, and power-source status indicators.
-- **Problem Addressed:** Demonstrates situational awareness and border-proximity alerting to help prevent unintentional maritime boundary violations by fishing vessels.
-- **Technologies:** HTML5, CSS3, JavaScript (SVG mapping and interactive state simulation).
-- **Status:** Frontend Prototype *(web dashboard and vessel UI are implemented in frontend code; GPS hardware, deep-sea radio links, and backup battery telemetry are simulated/proposed integrations).*
-
-#### 4. Component Logger — Electronics Inventory & Custody Platform
-- **Repository:** [guhan-star/Component-Logger](https://github.com/guhan-star/Component-Logger) · **Live App:** [component-logger.vercel.app](https://component-logger.vercel.app)
-- **Description:** Full-stack engineering inventory application for tracking electronic components, stock quantities, lending/custody lifecycles, receipt review staging, and collaborative project BOM sharing.
-- **Problem Addressed:** Reduces lost parts, duplicate purchases, and undocumented component lending in student electronics labs and personal hardware workshops.
-- **Technologies:** Next.js 16, React 19, TypeScript, Tailwind CSS v4, PostgreSQL (Supabase), Prisma ORM, Upstash Redis.
-- **Status:** Active Web Application (deployed on Vercel).
-
-#### 5. J.A.R.V.I.S. Desktop — Cloud-AI Protocol & Lightweight Windows Client
-- **Repository:** [guhan-star/J.A.R.V.I.S](https://github.com/guhan-star/J.A.R.V.I.S)
-- **Description:** Desktop AI assistant HUD and lightweight Windows background agent client. Separates the Electron/React HUD and an unprivileged Windows background worker (communicating via authenticated Windows Named Pipes and DPAPI `safeStorage`) from a typed `CloudEnvelope` WebSocket protocol designed for cloud-side AI reasoning.
-- **Problem Addressed:** Explores secure local-to-cloud separation so heavy AI orchestration lives in the cloud while the Windows client stays lightweight and permission-scoped.
-- **Technologies:** Electron, React, TypeScript, Vite, Node.js, Windows Named Pipes, Gemini API.
-- **Status:** Active Development *(Electron HUD, background agent runtime, and protocol validation are verified locally; external cloud backend server is not yet deployed).*
+- **Problem Addressed:** Providing environmental and motion visibility across distributed sensor points without depending on cellular coverage or existing Wi-Fi infrastructure.
+- **Engineering Approach:** Designed a three-node (`Node A`, `Node B`, `Node C`) wireless sensor network using identical radio configurations on 433 MHz LoRa. Each node samples local sensors, broadcasts formatted telemetry (`<ID>:<accel>,<tilt>,<temp>,<humidity>`), listens for sibling nodes, and serves a local Wi-Fi Access Point dashboard.
+- **Hardware & Software Technologies:** ESP32, SX1278 LoRa (433 MHz), MPU6050, DHT11, C++ / Arduino, embedded Wi-Fi web server.
+- **Implemented Capabilities:**
+  - Real-time local sensing of acceleration magnitude, tilt angle, temperature, and humidity.
+  - Direct peer-to-peer / broadcast LoRa packet exchange between Nodes A, B, and C.
+  - Local heartbeat LED, danger-threshold alert LED, and auto-refreshing browser dashboard per node.
+  - *Scope note:* Current firmware implements direct peer/broadcast communication; multi-hop packet forwarding and dynamic mesh routing are documented as future work, not implemented features.
+- **Current Status:** Prototype / Educational Project.
+- **Links:** [Repository](https://github.com/guhan-star/Project-ECHO) · [Project Documentation](https://github.com/guhan-star/Project-ECHO/blob/main/Project-ECHO-README.md)
 
 ---
 
-### Applied Analytics & Utility Projects
+### 2. IoT Sentinel — Network Botnet Detection Prototype
 
-- **[Smart Manufacturing Predictive Quality Analytics](https://github.com/guhan-star/smart-manufacturing-predictive-quality-analytics)** — End-to-end ML pipeline and interactive Streamlit dashboard for semiconductor wafer defect prediction using the UCI SECOM dataset. Built with Python, scikit-learn, pandas, Streamlit, and pytest CI. *(Status: Completed Phases 1–4)*
-- **[Smart Energy Analytics](https://github.com/guhan-star/smart-energy-analytics)** — Time-series electricity consumption analysis and demand forecasting system using the UCI Tetouan City dataset, with causal feature engineering and a Streamlit monitoring app. *(Status: Completed Team Pipeline & Dashboard)*
-- **[PyScan Port Scanner](https://github.com/guhan-star/pyscan-port-scanner)** — Lightweight, multi-threaded Python TCP port scanner using only the standard library to inspect open well-known IPv4 ports (`1–1024`) on `127.0.0.1`. *(Status: Completed Utility)*
-
----
-
-## Engineering Interests
-
-- **Embedded Intelligence & Edge AI:** Running lightweight inference and anomaly detection closer to sensors and local gateways.
-- **Industrial IoT (IIoT):** Telemetry pipelines, predictive quality/energy monitoring, and resilient field connectivity.
-- **Wireless Sensor Networks:** Sub-GHz LoRa communication, low-power node design, and multi-node telemetry protocols.
-- **Robotics & Automation:** Actuator control, sensor fusion, and closed-loop embedded systems.
-- **Electronics Prototyping:** Schematic capture, PCB layout in KiCad, and benchtop hardware bring-up.
+- **Problem Addressed:** Detecting anomalous and botnet-like traffic generated by compromised IoT devices on a local network before attacks propagate.
+- **Engineering Approach:** Split the system into a packet-capturing dashboard service (`dashboard/`) and an ML inference service (`ai_brain/`). Live network packets are captured with Scapy, converted into behavioral flow features (such as packet rates and byte ratios), and scored by a trained classifier.
+- **Hardware & Software Technologies:** Python, `XGBoost`, `scikit-learn`, `Scapy`, `Flask`, `pandas`, `matplotlib`, HTML/JavaScript.
+- **Implemented Capabilities:**
+  - XGBoost model training pipeline (`trainer.py`) using the IoT23 dataset.
+  - Live Scapy traffic capture (`sniffer.py`), Flask prediction API, CSV logging, and web alert dashboard (`dashboard.html`).
+  - Basic heuristic indicators (TTL checks and latency estimates) displayed as supporting forensic context; these are prototype-level signals rather than production-grade attribution.
+- **Current Status:** Hackathon Prototype.
+- **Links:** [Repository](https://github.com/guhan-star/Iot-Sentinal)
 
 ---
 
-## GitHub Activity & Statistics
+### 3. DeepSea Border Security System — Maritime Monitoring Frontend
 
-[![Guhan's GitHub Streak](https://streak-stats.demolab.com?user=guhan-star&theme=tokyonight&hide_border=true)](https://github.com/guhan-star)
-[![Guhan's Languages by Repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=guhan-star&theme=tokyonight)](https://github.com/guhan-star)
+- **Problem Addressed:** Improving situational awareness for coastal monitoring and helping fishing vessels recognize proximity to maritime borders and restricted zones.
+- **Engineering Approach:** Built a browser-based Coast Guard surveillance interface and companion vessel display prototype to visualize zone boundaries, simulated vessel telemetry, and power-state transitions.
+- **Hardware & Software Technologies:** HTML5, CSS3, JavaScript (interactive SVG maritime map and client-side state simulation).
+- **Implemented Capabilities:**
+  - Interactive SVG map displaying Safe, Border, and Restricted zones, vessel markers, and distance-to-border views.
+  - Simulated vessel activity logs (`NORMAL`, `POWER_CUT`, `SOS`, `FISHING_START`), alert feed, and `MAIN` / `SECONDARY` power-source indicators.
+  - *Hardware vs. simulation distinction:* The web dashboard and vessel display UI are implemented in frontend code; GPS receivers, deep-sea radio links, and internal backup battery hardware are simulated/proposed integrations rather than connected physical hardware.
+- **Current Status:** Frontend Prototype.
+- **Links:** [Repository](https://github.com/guhan-star/DeepSea-Border-Security-System)
 
-**Repository Highlights (Fallback Summary):**
-- **Primary Languages Across Repositories:** Python, TypeScript, C / C++, JavaScript, HTML / CSS
-- **Focus Areas:** Embedded & IoT Prototypes (`Project-ECHO`, `Iot-Sentinal`), Hardware Tooling (`Component-Logger`), Desktop/Cloud Architecture (`J.A.R.V.I.S`), Applied ML (`smart-manufacturing-predictive-quality-analytics`, `smart-energy-analytics`)
+---
+
+### 4. Component Logger — Electronics Inventory & Custody Platform
+
+- **Problem Addressed:** Tracking electronic components, stock quantities, borrowed parts, and procurement receipts across student hardware projects and lab workbenches.
+- **Engineering Approach:** Built a full-stack web application with atomic database transactions for stock/custody updates, token-hashed authentication, distributed rate limiting, and snapshot-based Bill of Materials (BOM) sharing.
+- **Hardware & Software Technologies:** Next.js 16, React 19, TypeScript, Tailwind CSS v4, PostgreSQL (Supabase), Prisma ORM, Upstash Redis, Resend.
+- **Implemented Capabilities:**
+  - Component inventory management with atomic lending/return custody tracking (`/loans`).
+  - Receipt review staging and batch commit workflow (`/receipt-review`) for JPEG, PNG, WebP, and PDF invoices.
+  - Collaborative project BOM sharing (up to 6 members) with field-level privacy controls.
+- **Current Status:** Active Web Application (deployed on Vercel).
+- **Links:** [Repository](https://github.com/guhan-star/Component-Logger) · [Live Application](https://component-logger.vercel.app)
+
+---
+
+### 5. J.A.R.V.I.S. Desktop — Cloud-AI Protocol & Lightweight Windows Client
+
+- **Problem Addressed:** Designing a responsive Windows desktop assistant without running heavy AI reasoning or orchestration models locally on the user's laptop.
+- **Engineering Approach:** Follows a **cloud-only AI direction** where heavy AI reasoning, multi-agent planning, and long-term memory belong in the cloud, while the Windows machine runs a lightweight local client for HUD interaction, audio/visual feedback, and approved laptop operations.
+- **Hardware & Software Technologies:** Electron, React, TypeScript, Vite, Node.js, Windows Named Pipes, DPAPI `safeStorage`, Gemini API integration.
+- **Implemented Capabilities:**
+  - Electron + React HUD with live OS CPU/RAM telemetry (`os` bindings) and DPAPI credential storage.
+  - Unprivileged Windows background agent runtime supervised over an authenticated Windows Named Pipe.
+  - Typed `CloudEnvelope` WebSocket protocol (`cloudProtocol/`) verified locally with mock transport tests.
+  - *Scope note:* The external cloud AI backend server is not yet deployed; cloud protocol behavior is currently verified against local mock transports.
+- **Current Status:** Active Development (local client and protocol verified; cloud backend pending).
+- **Links:** [Repository](https://github.com/guhan-star/J.A.R.V.I.S) · [Cloud Protocol Docs](https://github.com/guhan-star/J.A.R.V.I.S/blob/main/docs/CLOUD_PROTOCOL.md) · [Windows Agent Docs](https://github.com/guhan-star/J.A.R.V.I.S/blob/main/docs/WINDOWS_AGENT.md)
+
+---
+
+## Applied Software & Analytics Projects
+
+### Smart Manufacturing Predictive Quality Analytics
+- **Dataset & Workflow:** Uses the official **UCI SECOM** semiconductor manufacturing dataset across a 4-phase pipeline: SHA-256 data audit, fit/transform cleaning and BH-FDR statistical testing, chronological Train/Validation/Test modeling (`Dummy_Majority`, `LogisticRegression`, `RandomForest`, `HistGradientBoosting`), and an interactive Streamlit dashboard.
+- **Technologies:** Python, `scikit-learn`, `pandas`, `Streamlit`, `pytest`, GitHub Actions CI.
+- **Status:** Completed Phases 1–4 (academic/portfolio ML pipeline with automated tests; not deployed in a factory environment).
+- **Link:** [guhan-star/smart-manufacturing-predictive-quality-analytics](https://github.com/guhan-star/smart-manufacturing-predictive-quality-analytics)
+
+### Smart Energy Analytics
+- **Dataset & Workflow:** Uses the **UCI Tetouan City** power consumption dataset (`52,416` 10-minute observations) for data cleaning, causal feature engineering, chronological train/validation/test forecasting, and an interactive Streamlit monitoring dashboard.
+- **Technologies:** Python, `scikit-learn`, `pandas`, `Streamlit`, Jupyter Notebooks.
+- **Status:** Completed Team 4 ML pipeline and local Streamlit dashboard (academic project).
+- **Link:** [guhan-star/smart-energy-analytics](https://github.com/guhan-star/smart-energy-analytics)
+
+### PyScan Port Scanner
+- **Scope & Limitations:** A minimal, concurrent Python TCP port scanner using only the standard library. Currently hardcoded to scan well-known IPv4 TCP ports **`1–1024`** on **`127.0.0.1`** with a `0.5s` socket timeout. Intended strictly for authorized local diagnostics and educational networking study.
+- **Technologies:** Python 3.8+ (standard library `socket` and threading).
+- **Status:** Completed CLI Utility.
+- **Link:** [guhan-star/pyscan-port-scanner](https://github.com/guhan-star/pyscan-port-scanner)
+
+---
+
+## Technical Interests
+
+- **Embedded Systems & Firmware:** Bare-metal and RTOS fundamentals, peripheral drivers, and deterministic sensor acquisition.
+- **Edge AI & Intelligent Devices:** Bringing lightweight anomaly detection and inference closer to microcontrollers and local gateways.
+- **Wireless Sensor Networks & Industrial IoT:** Sub-GHz LoRa links, telemetry protocols, and reliable sensor-to-cloud pipelines.
+- **Robotics, Automation & Cyber-Physical Systems:** Closed-loop sensing, actuation, and real-time hardware-software feedback.
+- **Electronics & PCB Prototyping:** Schematic design, KiCad PCB layout, and hardware bring-up.
 
 ---
 

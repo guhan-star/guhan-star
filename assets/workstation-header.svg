@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Guhan K — Embedded Systems and IoT Engineering Workstation Header">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="60%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E172A"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D1FF"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.8"/>
+    </linearGradient>
+    <pattern id="pcbGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Card -->
+  <rect x="1" y="1" width="1198" height="278" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="276" rx="13" fill="url(#pcbGrid)"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="44" y="28" width="140" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Right-Side Embedded System Block Schematic -->
+  <g transform="translate(760, 38)" opacity="0.95">
+    <!-- Schematic Frame -->
+    <rect x="0" y="0" width="390" height="204" rx="10" fill="#080D1A" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="16" y="24" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">BENCH_TOPOLOGY // HARDWARE-SOFTWARE</text>
+
+    <!-- Trace Lines -->
+    <path d="M 110 82 L 155 82" stroke="#00D1FF" stroke-width="1.5" stroke-opacity="0.8"/>
+    <path d="M 235 82 L 280 82" stroke="#3B82F6" stroke-width="1.5" stroke-opacity="0.8"/>
+    <path d="M 195 112 L 195 142" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.8"/>
+
+    <!-- Solder Pads -->
+    <circle cx="110" cy="82" r="3" fill="#00D1FF"/>
+    <circle cx="155" cy="82" r="3" fill="#00D1FF"/>
+    <circle cx="235" cy="82" r="3" fill="#3B82F6"/>
+    <circle cx="280" cy="82" r="3" fill="#3B82F6"/>
+    <circle cx="195" cy="112" r="3" fill="#F59E0B"/>
+    <circle cx="195" cy="142" r="3" fill="#F59E0B"/>
+
+    <!-- Node 1: Sensors -->
+    <rect x="20" y="54" width="90" height="56" rx="6" fill="#0F172A" stroke="#00D1FF" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="65" y="78" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">SENSORS</text>
+    <text x="65" y="96" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">MPU6050 · DHT11</text>
+
+    <!-- Node 2: MCU -->
+    <rect x="155" y="50" width="80" height="62" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="195" y="77" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">ESP32</text>
+    <text x="195" y="96" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">C / C++ FW</text>
+
+    <!-- Node 3: RF / Net -->
+    <rect x="280" y="54" width="90" height="56" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="325" y="78" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">RF / NET</text>
+    <text x="325" y="96" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">LoRa · Wi-Fi</text>
+
+    <!-- Node 4: Edge / Cloud / UI -->
+    <rect x="95" y="142" width="200" height="44" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="195" y="162" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">SYSTEMS &amp; EDGE AI</text>
+    <text x="195" y="177" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Python · TypeScript · Dashboards</text>
+  </g>
+
+  <!-- Left-Side Identity Typography -->
+  <text x="44" y="62" fill="#00D1FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.6">ECE LAB // EMBEDDED SYSTEMS &amp; IOT</text>
+
+  <text x="44" y="114" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">Guhan K</text>
+
+  <text x="44" y="148" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Third-Year B.E. Electronics &amp; Communication Engineering</text>
+  <text x="44" y="174" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15">Velalar College of Engineering and Technology · Erode, Tamil Nadu, India</text>
+
+  <!-- Bottom Focus Strip -->
+  <rect x="44" y="204" width="670" height="38" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="62" cy="223" r="4" fill="#F59E0B"/>
+  <text x="76" y="227" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.6">ASPIRING EMBEDDED SYSTEMS ENGINEER · FIRMWARE · IOT · EDGE AI</text>
+</svg>
