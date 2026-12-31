@@ -1,0 +1,66 @@
+name: SVG Validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/**/*.svg"
+      - ".github/workflows/svg-validation.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "assets/**/*.svg"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-svgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate SVG XML structure and GitHub safety
+        run: |
+          python - <<'PY'
+          import glob
+          import re
+          import sys
+          import xml.etree.ElementTree as ET
+
+          svg_files = sorted(glob.glob("assets/**/*.svg", recursive=True))
+          if not svg_files:
+              print("::error::No SVG files found in assets/.")
+              sys.exit(1)
+
+          errors = []
+          for path in svg_files:
+              with open(path, "r", encoding="utf-8") as f:
+                  raw = f.read()
+              try:
+                  root = ET.fromstring(raw)
+              except ET.ParseError as exc:
+                  errors.append(f"{path}: XML parse error: {exc}")
+                  continue
+
+              if not root.tag.endswith("svg"):
+                  errors.append(f"{path}: Root element is not <svg> ({root.tag}).")
+              if "viewBox" not in root.attrib:
+                  errors.append(f"{path}: Missing viewBox attribute for responsive scaling.")
+              if re.search(r"<script\b|<foreignObject\b", raw, flags=re.IGNORECASE):
+                  errors.append(f"{path}: Contains <script> or <foreignObject> stripped by GitHub.")
+
+              print(f"PASS: {path} (viewBox={root.attrib.get('viewBox')})")
+
+          if errors:
+              for err in errors:
+                  print(f"::error::{err}")
+              sys.exit(1)
+          PY

@@ -1,0 +1,75 @@
+name: README Quality Validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/readme-quality.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Markdown structure, markers, and local assets
+        run: |
+          python - <<'PY'
+          import os
+          import re
+          import sys
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          errors = []
+          if not content.strip():
+              errors.append("README.md is empty.")
+
+          # Verify balanced code fences
+          fence_count = len(re.findall(r"^```", content, flags=re.MULTILINE))
+          if fence_count % 2 != 0:
+              errors.append(f"Unbalanced code fences detected ({fence_count}).")
+
+          # Verify automated activity markers
+          for marker in ("<!-- PROFILE-ACTIVITY:START -->", "<!-- PROFILE-ACTIVITY:END -->"):
+              if marker not in content:
+                  errors.append(f"Missing required marker: {marker}")
+
+          if content.find("<!-- PROFILE-ACTIVITY:START -->") > content.find("<!-- PROFILE-ACTIVITY:END -->"):
+              errors.append("PROFILE-ACTIVITY markers are out of order.")
+
+          # Check for empty Markdown links [label]()
+          empty_links = re.findall(r"\[[^\]]+\]\(\s*\)", content)
+          if empty_links:
+              errors.append(f"Empty Markdown links found: {empty_links}")
+
+          # Verify local relative image/asset paths exist
+          local_refs = re.findall(r"(?:!\[[^\]]*\]|\bsrc=[\"'])(\./[^\"'\)\s]+)", content)
+          for ref in local_refs:
+              path = ref.lstrip("./")
+              if not os.path.isfile(path):
+                  errors.append(f"Missing local asset referenced in README.md: {ref}")
+
+          if errors:
+              for err in errors:
+                  print(f"::error::{err}")
+              sys.exit(1)
+
+          print("README.md quality validation passed.")
+          PY

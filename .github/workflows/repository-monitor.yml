@@ -1,0 +1,105 @@
+name: Repository Monitor
+
+on:
+  workflow_run:
+    workflows:
+      - "README Quality Validation"
+      - "Link Validation"
+      - "SVG Validation"
+      - "Profile Metrics"
+    types: [completed]
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  monitor-health:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check required files and recent workflow health
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import urllib.request
+
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "User-Agent": "guhan-star-repo-monitor",
+          }
+          repo = os.environ["REPO"]
+
+          required_files = [
+              "README.md",
+              "assets/workstation-header.svg",
+              "assets/lab-architecture.svg",
+          ]
+          missing = [p for p in required_files if not os.path.isfile(p)]
+
+          runs_req = urllib.request.Request(
+              f"https://api.github.com/repos/{repo}/actions/runs?per_page=10",
+              headers=headers,
+          )
+          with urllib.request.urlopen(runs_req, timeout=15) as resp:
+              runs = json.loads(resp.read().decode("utf-8")).get("workflow_runs", [])
+
+          failed_runs = [
+              f"- {r['name']} (#{r['run_number']}): {r['conclusion']} ({r['html_url']})"
+              for r in runs
+              if r.get("conclusion") == "failure" and r.get("name") != "Repository Monitor"
+          ]
+
+          if not missing and not failed_runs:
+              print("Repository health check passed: all assets present and no recent workflow failures.")
+              raise SystemExit(0)
+
+          # Avoid duplicate open monitor issues
+          issues_req = urllib.request.Request(
+              f"https://api.github.com/repos/{repo}/issues?state=open&per_page=20",
+              headers=headers,
+          )
+          with urllib.request.urlopen(issues_req, timeout=15) as resp:
+              open_issues = json.loads(resp.read().decode("utf-8"))
+
+          if any(i["title"].startswith("[Monitor]") for i in open_issues):
+              print("An open [Monitor] issue already exists; skipping duplicate issue creation.")
+              raise SystemExit(0)
+
+          body_lines = ["Automated repository health check detected issues:\n"]
+          if missing:
+              body_lines.append("### Missing Required Files")
+              body_lines.extend(f"- `{m}`" for m in missing)
+          if failed_runs:
+              body_lines.append("\n### Recent Failed Workflows")
+              body_lines.extend(failed_runs)
+
+          payload = json.dumps({
+              "title": "[Monitor] Profile repository health alert",
+              "body": "\n".join(body_lines),
+          }).encode("utf-8")
+
+          create_req = urllib.request.Request(
+              f"https://api.github.com/repos/{repo}/issues",
+              data=payload,
+              headers={**headers, "Content-Type": "application/json"},
+              method="POST",
+          )
+          with urllib.request.urlopen(create_req, timeout=15) as resp:
+              print(f"Created monitor issue (status {resp.status}).")
+          PY

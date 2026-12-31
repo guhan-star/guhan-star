@@ -1,0 +1,81 @@
+name: Link Validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/link-validation.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "README.md"
+  schedule:
+    - cron: "0 6 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate URLs in README.md
+        run: |
+          python - <<'PY'
+          import re
+          import sys
+          import urllib.error
+          import urllib.request
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          urls = sorted(set(re.findall(r"https?://[^\s\)\>\]\"']+", content)))
+          hard_failures = []
+          soft_warnings = []
+
+          # External services that may rate-limit or block automated CI bots
+          transient_codes = {405, 429, 502, 503, 504, 999}
+
+          for url in urls:
+              req = urllib.request.Request(
+                  url,
+                  method="HEAD",
+                  headers={"User-Agent": "guhan-star-profile-link-checker/1.0"},
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=15) as resp:
+                      print(f"OK ({resp.status}): {url}")
+              except urllib.error.HTTPError as e:
+                  if e.code in transient_codes:
+                      soft_warnings.append(f"WARN ({e.code}): {url}")
+                  elif e.code == 403 and "linkedin.com" in url:
+                      soft_warnings.append(f"WARN ({e.code}): {url}")
+                  else:
+                      hard_failures.append(f"FAIL ({e.code}): {url}")
+              except Exception as e:
+                  if "github.com" in url:
+                      hard_failures.append(f"FAIL ({e}): {url}")
+                  else:
+                      soft_warnings.append(f"WARN ({e}): {url}")
+
+          for w in soft_warnings:
+              print(f"::warning::{w}")
+
+          if hard_failures:
+              for f_err in hard_failures:
+                  print(f"::error::{f_err}")
+              sys.exit(1)
+
+          print(f"Checked {len(urls)} URLs with 0 hard failures.")
+          PY
