@@ -177,11 +177,12 @@ _Updated automatically by `.github/workflows/profile-metrics.yml`._
 
 | Repository | Primary Language | Last Updated (UTC) |
 | :--- | :--- | :--- |
-| [guhan-star/guhan-star](https://github.com/guhan-star/guhan-star) | — | 2026-12-11 |
-| [guhan-star/J.A.R.V.I.S](https://github.com/guhan-star/J.A.R.V.I.S) | TypeScript | 2026-11-24 |
-| [guhan-star/Project-ECHO](https://github.com/guhan-star/Project-ECHO) | — | 2026-10-31 |
-| [guhan-star/Iot-Sentinal](https://github.com/guhan-star/Iot-Sentinal) | Python | 2026-10-31 |
-| [guhan-star/Component-Logger](https://github.com/guhan-star/Component-Logger) | TypeScript | 2026-10-31 |
+| [guhan-star/Arc-Cast](https://github.com/guhan-star/Arc-Cast) | — | 2026-12-31 |
+| [guhan-star/FOGBLOCK](https://github.com/guhan-star/FOGBLOCK) | Python | 2026-12-31 |
+| [guhan-star/FilePilot](https://github.com/guhan-star/FilePilot) | Python | 2026-12-16 |
+| [guhan-star/Personal-Hub](https://github.com/guhan-star/Personal-Hub) | TypeScript | 2026-11-24 |
+| [guhan-star/J.A.R.V.I.S](https://github.com/guhan-star/J.A.R.V.I.S) | TypeScript | 2026-12-10 |
+| [guhan-star/smart-manufacturing-predictive-quality-analytics](https://github.com/guhan-star/smart-manufacturing-predictive-quality-analytics) | Jupyter Notebook | 2026-11-12 |
 <!-- PROFILE-ACTIVITY:END -->
 
 ---
